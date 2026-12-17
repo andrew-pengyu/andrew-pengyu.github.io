@@ -39,6 +39,7 @@ He received his Bachelor’s degree in Artificial Intelligence from NCEPU in 202
 
 # 🔥 News
 - Preparing for several exciting projects!
+- *2026.12*: &nbsp; One paper accepted by **ICLR 2027**.
 - *2026.04*: &nbsp; One paper accepted by **Pattern Recognition Letters**.
 
 
