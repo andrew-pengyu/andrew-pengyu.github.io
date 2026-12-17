@@ -46,10 +46,10 @@ He received his Bachelor’s degree in Artificial Intelligence from NCEPU in 202
 # 📝 Publications 
 (†Equal contribution, \*Corresponding authors)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR. 2027</div><img src='images/unmind.png' width="190" height="90"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR. 2027</div><img src='images/Unimind_ICLR2027.png' width="190" height="90"></div></div>
 <div class='paper-box-text' markdown="1"> 
 **Empowering Brain-Computer Interface Decoding with Large Language Models**
-[[Paper](https://arxiv.org/abs/2506.18962)]
+[[Paper](https://openreview.net/forum?id=i8mS0RauMb&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions))]
 
 Zhouheng Yao, Jiamin Wu, Weiheng Lu, Yu Zhu, **Pengyu Zhu**, Yuchen Zhou, Weijian Mai, Qihao Zheng, Bin Min, Chunfeng Song\*
 
