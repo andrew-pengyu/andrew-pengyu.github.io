@@ -46,7 +46,7 @@ He received his Bachelor’s degree in Artificial Intelligence from NCEPU in 202
 # 📝 Publications 
 (†Equal contribution, \*Corresponding authors)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR Letter. 2026</div><img src='images/GCM.png' width="190" height="90"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR. 2027</div><img src='images/GCM.png' width="190" height="90"></div></div>
 <div class='paper-box-text' markdown="1"> 
 **A Jade Image Retrieval Method Based on Self-Supervised Learning and Dynamically Composable Attention**
 [[Paper](https://www.sciencedirect.com/science/article/pii/S016786552600139X)]
@@ -54,6 +54,18 @@ He received his Bachelor’s degree in Artificial Intelligence from NCEPU in 202
 Wenjia Li, Shangxiao Qiao, **Pengyu Zhu**, Yixuan Zhao, Zhenyu Wang\*
 
 **Pattern Recognition Letters 2026 ·Second student author** 
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR Letter. 2026</div><img src='images/unmind.png' width="190" height="90"></div></div>
+<div class='paper-box-text' markdown="1"> 
+**Empowering Brain-Computer Interface Decoding with Large Language Models**
+[[Paper](https://arxiv.org/abs/2506.18962)]
+
+Zhouheng Yao, Jiamin Wu, Weiheng Lu, Yu Zhu, **Pengyu Zhu**, Yuchen Zhou, Weijian Mai, Qihao Zheng, Bin Min, Chunfeng Song\*
+
+**ICLR 2026 ·Second student author** 
 </div>
 </div>
 
